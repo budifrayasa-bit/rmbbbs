@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --color-primary: #2563eb;
+  --color-primary-hover: #1d4ed8;
+  --radius-xl: 12px;
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-[#f8fafc] text-slate-900 antialiased;
+  }
+}
+
+.dashboard-card {
+  @apply bg-white border border-slate-200/60 shadow-[0_1px_3px_rgba(0,0,0,0.05)] rounded-xl overflow-hidden transition-all duration-200;
+}
+
+.btn-primary {
+  @apply bg-primary text-white px-5 py-2.5 rounded-xl font-semibold transition-all hover:bg-primary-hover active:scale-[0.98] disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center gap-2 shadow-sm shadow-blue-200;
+}
+
+.btn-secondary {
+  @apply bg-white border border-slate-200 text-slate-700 px-5 py-2.5 rounded-xl font-semibold transition-all hover:bg-slate-50 hover:border-slate-300 active:scale-[0.98] flex items-center justify-center gap-2;
+}
+
+.sidebar-link {
+  @apply flex items-center gap-3 px-4 py-2.5 rounded-xl transition-all duration-200 text-slate-500 font-medium hover:text-slate-900 hover:bg-slate-100/80;
+}
+
+.sidebar-link.active {
+  @apply bg-blue-50 text-blue-600 font-semibold;
+}
